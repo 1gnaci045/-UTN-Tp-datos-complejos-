@@ -1,0 +1,7 @@
+cuaderno,120.5,30
+lapiz,100.0,25
+lapizera,80.0,40
+cuaderno3,21,1
+hola,1,1
+hola3,1,1
+hola,1,1
